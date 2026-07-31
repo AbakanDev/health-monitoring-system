@@ -4,8 +4,8 @@ import retrofit2.Retrofit
 import retrofit2.converter.gson.GsonConverterFactory
 
 object RetrofitClient {
-    // THAY BẰNG LINK RENDER CỦA BẠN (nhớ có dấu / ở cuối)
-    private const val BASE_URL = "https://health-app-backend-pscl.onrender.com/"
+
+    private const val BASE_URL = "https://deck-crepe-dried.ngrok-free.dev/"
 
     val instance: ApiService by lazy {
         val retrofit = Retrofit.Builder()
