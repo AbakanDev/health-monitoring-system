@@ -14,7 +14,7 @@
             android:roundIcon="@mipmap/img_adaptive_icon_round"
             android:supportsRtl="true"
             android:theme="@style/Theme.TruyVetYTe"
-            android:usesCleartextTraffic="true">
+            android:networkSecurityConfig="@xml/network_security_config">
         <activity
                 android:name=".ScannerActivity"
                 android:exported="false"/>
