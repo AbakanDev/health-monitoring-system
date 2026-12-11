@@ -27,26 +27,26 @@
                 <category android:name="android.intent.category.LAUNCHER"/>
             </intent-filter>
         </activity>
-        <activity android:name=".LoginActivity"/>
-        <activity android:name=".MainActivity"/>
-        <activity android:name=".MedicalActivity"
+        <activity android:name=".feature.auth.LoginActivity"/>
+        <activity android:name=".feature.dashboard.MainActivity"/>
+        <activity android:name=".feature.dashboard.MedicalActivity"
                   android:exported="false" />
-        <activity android:name=".PersonalDetailActivity"/>
+        <activity android:name=".feature.auth.PersonalDetailActivity"/>
         <activity
-                android:name=".RegisterActivity"
+                android:name=".feature.auth.RegisterActivity"
                 android:exported="false"/>
         <activity
-                android:name=".RegisterSuccessActivity"
+                android:name=".feature.auth.RegisterSuccessActivity"
                 android:exported="false"
                 android:screenOrientation="portrait"/>
         <!-- <activity
-                android:name=".KhaiBao2"
+                android:name=".feature.declaration.KhaiBao2"
                 android:exported="false"/> -->
         <activity
-                android:name=".ChucMungKhaiBao"
+                android:name=".feature.declaration.ChucMungKhaiBao"
                 android:exported="false"/>
         <activity
-                android:name=".HelpChatBotActivity"
+                android:name=".feature.help.HelpChatBotActivity"
                 android:windowSoftInputMode="adjustResize"
                 android:exported="false"/>
     </application>
